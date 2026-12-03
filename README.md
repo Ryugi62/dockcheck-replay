@@ -5,6 +5,7 @@ cross-device 600/600, sorbitol / PEG 400 open-set, supplier-2 false alarm, scan-
 pitch build from four result files. This bundle re-runs the four scripts from public spectra and checks that the
 results are identical.
 
+    python3 -m venv venv && . venv/bin/activate   # clean environment (verified 2026-12-04, empty HOME)
     pip install -r requirements.txt
     python3 run_all.py          # bundled inputs; exit 0 = 7/7 inputs + 4/4 results identical
     python3 run_all.py --fetch  # re-download the 7 inputs from the sources below first
@@ -29,3 +30,5 @@ spectra; it is not % w/w. The seeds are fixed inside each script.
 
 sha256 of each input is in run_all.py (INPUTS); a changed byte stops the run before any computation (exit 2).
 Re-downloaded from both sources on 2026-11-26: 7/7 identical.
+
+Code: MIT (see LICENSE). Data: third-party, CC BY 4.0, attribution above.
