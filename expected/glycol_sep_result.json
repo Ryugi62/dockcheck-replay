@@ -1,0 +1,261 @@
+{
+ "source": "Banerjee 2025 PMC7618519 Fig.2 (Agilent Resolve SORS 830 nm), digitized",
+ "coverage": {
+  "DEG": 1.0,
+  "EG": 1.0,
+  "glycerol": 1.0,
+  "PG": 1.0
+ },
+ "top_peaks_cm1": {
+  "DEG": [
+   [
+    893.0,
+    0.84
+   ],
+   [
+    1081.0,
+    0.73
+   ],
+   [
+    1278.0,
+    0.71
+   ],
+   [
+    1462.0,
+    0.99
+   ]
+  ],
+  "EG": [
+   [
+    864.0,
+    0.97
+   ],
+   [
+    1064.0,
+    0.39
+   ],
+   [
+    1088.0,
+    0.49
+   ],
+   [
+    1460.0,
+    0.53
+   ]
+  ],
+  "glycerol": [
+   [
+    843.0,
+    0.72
+   ],
+   [
+    858.0,
+    0.87
+   ],
+   [
+    1056.0,
+    0.98
+   ],
+   [
+    1459.0,
+    0.72
+   ]
+  ],
+  "PG": [
+   [
+    804.0,
+    0.35
+   ],
+   [
+    840.0,
+    0.95
+   ],
+   [
+    1083.0,
+    0.38
+   ],
+   [
+    1459.0,
+    0.54
+   ]
+  ]
+ },
+ "identity": {
+  "snr30": {
+   "accuracy": 1.0,
+   "n": 1200,
+   "confusion": {
+    "DEG": {
+     "DEG": 300,
+     "EG": 0,
+     "glycerol": 0,
+     "PG": 0
+    },
+    "EG": {
+     "DEG": 0,
+     "EG": 300,
+     "glycerol": 0,
+     "PG": 0
+    },
+    "glycerol": {
+     "DEG": 0,
+     "EG": 0,
+     "glycerol": 300,
+     "PG": 0
+    },
+    "PG": {
+     "DEG": 0,
+     "EG": 0,
+     "glycerol": 0,
+     "PG": 300
+    }
+   }
+  },
+  "snr10": {
+   "accuracy": 1.0,
+   "n": 1200,
+   "confusion": {
+    "DEG": {
+     "DEG": 300,
+     "EG": 0,
+     "glycerol": 0,
+     "PG": 0
+    },
+    "EG": {
+     "DEG": 0,
+     "EG": 300,
+     "glycerol": 0,
+     "PG": 0
+    },
+    "glycerol": {
+     "DEG": 0,
+     "EG": 0,
+     "glycerol": 300,
+     "PG": 0
+    },
+    "PG": {
+     "DEG": 0,
+     "EG": 0,
+     "glycerol": 0,
+     "PG": 300
+    }
+   }
+  }
+ },
+ "swap": {
+  "PG_snr30": {
+   "threshold_foreign_share": 0.0587,
+   "false_alarm_pure": 0.05,
+   "detect": {
+    "EG": {
+     "1%": 0.093,
+     "2%": 0.157,
+     "5%": 0.427,
+     "10%": 0.997,
+     "25%": 1.0,
+     "50%": 1.0,
+     "100%": 1.0
+    },
+    "DEG": {
+     "1%": 0.083,
+     "2%": 0.137,
+     "5%": 0.617,
+     "10%": 1.0,
+     "25%": 1.0,
+     "50%": 1.0,
+     "100%": 1.0
+    }
+   }
+  },
+  "PG_snr10": {
+   "threshold_foreign_share": 0.0686,
+   "false_alarm_pure": 0.05,
+   "detect": {
+    "EG": {
+     "1%": 0.093,
+     "2%": 0.133,
+     "5%": 0.347,
+     "10%": 0.923,
+     "25%": 1.0,
+     "50%": 1.0,
+     "100%": 1.0
+    },
+    "DEG": {
+     "1%": 0.06,
+     "2%": 0.143,
+     "5%": 0.457,
+     "10%": 0.993,
+     "25%": 1.0,
+     "50%": 1.0,
+     "100%": 1.0
+    }
+   }
+  },
+  "glycerol_snr30": {
+   "threshold_foreign_share": 0.0742,
+   "false_alarm_pure": 0.05,
+   "detect": {
+    "EG": {
+     "1%": 0.103,
+     "2%": 0.237,
+     "5%": 0.56,
+     "10%": 0.997,
+     "25%": 1.0,
+     "50%": 1.0,
+     "100%": 1.0
+    },
+    "DEG": {
+     "1%": 0.133,
+     "2%": 0.203,
+     "5%": 0.597,
+     "10%": 1.0,
+     "25%": 1.0,
+     "50%": 1.0,
+     "100%": 1.0
+    }
+   }
+  },
+  "glycerol_snr10": {
+   "threshold_foreign_share": 0.1095,
+   "false_alarm_pure": 0.05,
+   "detect": {
+    "EG": {
+     "1%": 0.07,
+     "2%": 0.097,
+     "5%": 0.287,
+     "10%": 0.773,
+     "25%": 1.0,
+     "50%": 1.0,
+     "100%": 1.0
+    },
+    "DEG": {
+     "1%": 0.087,
+     "2%": 0.12,
+     "5%": 0.287,
+     "10%": 0.813,
+     "25%": 1.0,
+     "50%": 1.0,
+     "100%": 1.0
+    }
+   }
+  }
+ },
+ "strongest_band_cm1": {
+  "DEG": 1462.0,
+  "EG": 864.0,
+  "glycerol": 1056.0,
+  "PG": 840.0
+ },
+ "gap_vs_PG_cm1": {
+  "DEG": 622.0,
+  "EG": 24.0,
+  "glycerol": 216.0
+ },
+ "limits": [
+  "figure digitization (~1.2 cm-1 per px), one spectrum per compound",
+  "source instrument resolution not stated; 7 cm-1 broadening applied on top (conservative)",
+  "mixing = linear sum of max-normalized spectra (signal share), not w/w; Raman cross-section not corrected",
+  "no glass-vial background, fluorescence or 808 vs 830 nm difference modelled",
+  "the paper's own PLS LOD on the device: ~0.5% in neat PG, ~1% in neat glycerol (abstract)"
+ ]
+}

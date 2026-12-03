@@ -1,0 +1,349 @@
+{
+ "source": "Banerjee 2025 J Pharm Biomed Anal 265:117031 (PMC7618519) Fig.2 digitized + Fig.3 printed RMSEP + abstract LOD",
+ "inputs_sha256": {
+  "~/jarvis/handoff/drop/blaise-xtech/data/pmc7618519/supp/EMS211587-f002.jpg": "00e6764813f57645039e1787a82b6f50f39c475c6861e3540a682232994f045e",
+  "~/jarvis/handoff/drop/blaise-xtech/data/pmc7618519/supp/EMS211587-f003.jpg": "19a5075097249cc3d18f4806b9fec5acf08e27f1cc90b355eae815a1bf805623",
+  "~/jarvis/handoff/drop/blaise-xtech/data/pmc7618519/fulltext.xml": "ac3432144e2c4a99be53a50da626b0f51d6993854c6583db1d4ee7e8fb18bf1b"
+ },
+ "trials": 150,
+ "seed": 20261126,
+ "anchor_real_ww": {
+  "PG_glass": {
+   "DEG": {
+    "rmsep_pct": 0.10555,
+    "lod_3p3_pct": 0.348
+   },
+   "EG": {
+    "rmsep_pct": 0.042139,
+    "lod_3p3_pct": 0.139
+   }
+  },
+  "PG_amberPET": {
+   "DEG": {
+    "rmsep_pct": 0.05198,
+    "lod_3p3_pct": 0.172
+   },
+   "EG": {
+    "rmsep_pct": 0.048625,
+    "lod_3p3_pct": 0.16
+   }
+  },
+  "text_lod_pct": {
+   "PG": 0.5,
+   "glycerol": 1.0
+  },
+  "conditions": "Agilent Resolve handheld SORS, 830 nm, 475 mW, 25 s; gravimetric 10/5/2/1/0.5/0.1/0.05 % w/w; PLS 3 LV; 3 cal + 3 test scans per level, vial moved between scans"
+ },
+ "unaligned_floor_share": {
+  "shift3": {
+   "snr10": {
+    "EG": 0.25,
+    "DEG": 0.1
+   },
+   "snr30": {
+    "EG": 0.1,
+    "DEG": 0.1
+   },
+   "snr100": {
+    "EG": 0.1,
+    "DEG": 0.1
+   },
+   "snr300": {
+    "EG": 0.1,
+    "DEG": 0.1
+   }
+  },
+  "shift0": {
+   "snr10": {
+    "EG": 0.1,
+    "DEG": 0.1
+   },
+   "snr30": {
+    "EG": 0.05,
+    "DEG": 0.05
+   },
+   "snr100": {
+    "EG": 0.01,
+    "DEG": 0.01
+   },
+   "snr300": {
+    "EG": 0.005,
+    "DEG": 0.005
+   }
+  }
+ },
+ "unaligned_raw": {
+  "shift3_snr10": {
+   "threshold": 0.0605,
+   "false_alarm": 0.053,
+   "detect": {
+    "EG": {
+     "0.5%": 0.1,
+     "1%": 0.133,
+     "2%": 0.22,
+     "5%": 0.42,
+     "10%": 0.947,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.087,
+     "1%": 0.12,
+     "2%": 0.213,
+     "5%": 0.627,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  },
+  "shift3_snr30": {
+   "threshold": 0.0566,
+   "false_alarm": 0.053,
+   "detect": {
+    "EG": {
+     "0.5%": 0.133,
+     "1%": 0.107,
+     "2%": 0.293,
+     "5%": 0.447,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.107,
+     "1%": 0.12,
+     "2%": 0.173,
+     "5%": 0.667,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  },
+  "shift3_snr100": {
+   "threshold": 0.0569,
+   "false_alarm": 0.053,
+   "detect": {
+    "EG": {
+     "0.5%": 0.067,
+     "1%": 0.12,
+     "2%": 0.2,
+     "5%": 0.393,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.06,
+     "1%": 0.113,
+     "2%": 0.12,
+     "5%": 0.68,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  },
+  "shift3_snr300": {
+   "threshold": 0.0557,
+   "false_alarm": 0.053,
+   "detect": {
+    "EG": {
+     "0.5%": 0.087,
+     "1%": 0.107,
+     "2%": 0.167,
+     "5%": 0.46,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.093,
+     "1%": 0.06,
+     "2%": 0.153,
+     "5%": 0.66,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  },
+  "shift0_snr10": {
+   "threshold": 0.036,
+   "false_alarm": 0.053,
+   "detect": {
+    "EG": {
+     "0.5%": 0.113,
+     "1%": 0.12,
+     "2%": 0.34,
+     "5%": 0.78,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.133,
+     "1%": 0.193,
+     "2%": 0.28,
+     "5%": 0.92,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  },
+  "shift0_snr30": {
+   "threshold": 0.0132,
+   "false_alarm": 0.053,
+   "detect": {
+    "EG": {
+     "0.5%": 0.24,
+     "1%": 0.4,
+     "2%": 0.86,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.167,
+     "1%": 0.467,
+     "2%": 0.913,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  },
+  "shift0_snr100": {
+   "threshold": 0.004,
+   "false_alarm": 0.053,
+   "detect": {
+    "EG": {
+     "0.5%": 0.727,
+     "1%": 0.993,
+     "2%": 1.0,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.847,
+     "1%": 1.0,
+     "2%": 1.0,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  },
+  "shift0_snr300": {
+   "threshold": 0.0015,
+   "false_alarm": 0.053,
+   "detect": {
+    "EG": {
+     "0.5%": 1.0,
+     "1%": 1.0,
+     "2%": 1.0,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 1.0,
+     "1%": 1.0,
+     "2%": 1.0,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  }
+ },
+ "aligned_floor_share": {
+  "snr10": {
+   "EG": 0.1,
+   "DEG": 0.1
+  },
+  "snr30": {
+   "EG": 0.05,
+   "DEG": 0.05
+  },
+  "snr100": {
+   "EG": 0.02,
+   "DEG": 0.01
+  }
+ },
+ "aligned_false_alarm": {
+  "snr10": 0.053,
+  "snr30": 0.053,
+  "snr100": 0.053
+ },
+ "aligned_raw": {
+  "snr10": {
+   "threshold": 0.0401,
+   "detect": {
+    "EG": {
+     "0.5%": 0.1,
+     "1%": 0.133,
+     "2%": 0.26,
+     "5%": 0.7,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.14,
+     "1%": 0.12,
+     "2%": 0.333,
+     "5%": 0.86,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  },
+  "snr30": {
+   "threshold": 0.0159,
+   "detect": {
+    "EG": {
+     "0.5%": 0.2,
+     "1%": 0.413,
+     "2%": 0.753,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.18,
+     "1%": 0.413,
+     "2%": 0.92,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  },
+  "snr100": {
+   "threshold": 0.0071,
+   "detect": {
+    "EG": {
+     "0.5%": 0.373,
+     "1%": 0.833,
+     "2%": 1.0,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "DEG": {
+     "0.5%": 0.52,
+     "1%": 0.993,
+     "2%": 1.0,
+     "5%": 1.0,
+     "10%": 1.0,
+     "25%": 1.0
+    }
+   }
+  }
+ },
+ "driver": "wavenumber_jitter",
+ "reading": [
+  "±3 cm-1 per-scan wavenumber jitter, not noise or band overlap, sets the old 10% floor: removing noise (SNR 300) leaves it.",
+  "With zero jitter and SNR 300 the simulator floor reaches the size of the real 0.5% w/w device LOD — consistent with share≈w/w, not a measured conversion factor.",
+  "Per-scan shift alignment before unmixing lowers the floor at SNR 30 (see aligned_floor_share)."
+ ],
+ "limits": [
+  "signal share is not w/w; Raman cross-section not measured",
+  "real anchor is another instrument (830 nm SORS, 475 mW, 25 s), not Blaise 808 nm",
+  "one digitized spectrum per compound; noise added to the same spectrum",
+  "Fig.3 numbers read from printed text in the figure, not from raw data"
+ ]
+}

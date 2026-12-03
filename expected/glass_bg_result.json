@@ -1,0 +1,99 @@
+{
+ "glass_center_cm1": 1012,
+ "glass_fwhm_cm1": 600.0,
+ "n_per_cell": 300,
+ "PG_snr10": {
+  "0.5": {
+   "no_glass_term": {
+    "threshold": 0.0887,
+    "false_alarm_pure": 0.05,
+    "detect_EG": {
+     "5%": 0.44,
+     "10%": 0.947,
+     "25%": 1.0
+    }
+   },
+   "glass_term": {
+    "threshold": 0.0593,
+    "false_alarm_pure": 0.05,
+    "detect_EG": {
+     "5%": 0.44,
+     "10%": 0.977,
+     "25%": 1.0
+    }
+   },
+   "glass_term_misfit": {
+    "threshold": 0.0717,
+    "false_alarm_pure": 0.05,
+    "detect_EG": {
+     "5%": 0.417,
+     "10%": 0.927,
+     "25%": 1.0
+    }
+   }
+  },
+  "1": {
+   "no_glass_term": {
+    "threshold": 0.1171,
+    "false_alarm_pure": 0.05,
+    "detect_EG": {
+     "5%": 0.503,
+     "10%": 0.917,
+     "25%": 1.0
+    }
+   },
+   "glass_term": {
+    "threshold": 0.0701,
+    "false_alarm_pure": 0.05,
+    "detect_EG": {
+     "5%": 0.407,
+     "10%": 0.91,
+     "25%": 1.0
+    }
+   },
+   "glass_term_misfit": {
+    "threshold": 0.0813,
+    "false_alarm_pure": 0.05,
+    "detect_EG": {
+     "5%": 0.41,
+     "10%": 0.943,
+     "25%": 1.0
+    }
+   }
+  },
+  "3": {
+   "no_glass_term": {
+    "threshold": 0.3127,
+    "false_alarm_pure": 0.05,
+    "detect_EG": {
+     "5%": 0.283,
+     "10%": 0.673,
+     "25%": 1.0
+    }
+   },
+   "glass_term": {
+    "threshold": 0.0874,
+    "false_alarm_pure": 0.05,
+    "detect_EG": {
+     "5%": 0.263,
+     "10%": 0.75,
+     "25%": 1.0
+    }
+   },
+   "glass_term_misfit": {
+    "threshold": 0.1264,
+    "false_alarm_pure": 0.05,
+    "detect_EG": {
+     "5%": 0.307,
+     "10%": 0.79,
+     "25%": 1.0
+    }
+   }
+  }
+ },
+ "limits": [
+  "glass band shape assumed (Gaussian 1012 cm-1, FWHM 600), not a measured empty vial",
+  "shot noise only; no detector dark/read noise",
+  "same digitised 830 nm references as glycol_sep"
+ ]
+}
