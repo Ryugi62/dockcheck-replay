@@ -1,0 +1,334 @@
+{
+ "spec": "projects/blaise-xtech-2026/SPEC.md §16 v0.13",
+ "seed": 20261206,
+ "trials": 1000,
+ "band": {
+  "snr30": {
+   "10": {
+    "threshold_alarm": 0.0441,
+    "threshold_ambiguous": 0.0407,
+    "clean_alarm": 0.054,
+    "clean_ambiguous": 0.088,
+    "mixed": {
+     "DEG": {
+      "5%": {
+       "alarm": 0.706,
+       "ambiguous": 0.192,
+       "pass": 0.102
+      },
+      "10%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "EG": {
+      "5%": {
+       "alarm": 0.618,
+       "ambiguous": 0.196,
+       "pass": 0.186
+      },
+      "10%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "sorbitol(solid)": {
+      "5%": {
+       "alarm": 0.555,
+       "ambiguous": 0.171,
+       "pass": 0.274
+      },
+      "10%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "PEG400": {
+      "5%": {
+       "alarm": 0.506,
+       "ambiguous": 0.271,
+       "pass": 0.223
+      },
+      "10%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     }
+    }
+   },
+   "20": {
+    "threshold_alarm": 0.0441,
+    "threshold_ambiguous": 0.0386,
+    "clean_alarm": 0.054,
+    "clean_ambiguous": 0.206,
+    "mixed": {
+     "DEG": {
+      "5%": {
+       "alarm": 0.706,
+       "ambiguous": 0.251,
+       "pass": 0.043
+      },
+      "10%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "EG": {
+      "5%": {
+       "alarm": 0.618,
+       "ambiguous": 0.28,
+       "pass": 0.102
+      },
+      "10%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "sorbitol(solid)": {
+      "5%": {
+       "alarm": 0.555,
+       "ambiguous": 0.26,
+       "pass": 0.185
+      },
+      "10%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "PEG400": {
+      "5%": {
+       "alarm": 0.506,
+       "ambiguous": 0.371,
+       "pass": 0.123
+      },
+      "10%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     }
+    }
+   }
+  },
+  "snr10": {
+   "10": {
+    "threshold_alarm": 0.1292,
+    "threshold_ambiguous": 0.1189,
+    "clean_alarm": 0.043,
+    "clean_ambiguous": 0.087,
+    "mixed": {
+     "DEG": {
+      "5%": {
+       "alarm": 0.079,
+       "ambiguous": 0.118,
+       "pass": 0.803
+      },
+      "10%": {
+       "alarm": 0.251,
+       "ambiguous": 0.257,
+       "pass": 0.492
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "EG": {
+      "5%": {
+       "alarm": 0.056,
+       "ambiguous": 0.103,
+       "pass": 0.841
+      },
+      "10%": {
+       "alarm": 0.178,
+       "ambiguous": 0.171,
+       "pass": 0.651
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "sorbitol(solid)": {
+      "5%": {
+       "alarm": 0.037,
+       "ambiguous": 0.112,
+       "pass": 0.851
+      },
+      "10%": {
+       "alarm": 0.125,
+       "ambiguous": 0.149,
+       "pass": 0.726
+      },
+      "25%": {
+       "alarm": 0.995,
+       "ambiguous": 0.003,
+       "pass": 0.002
+      }
+     },
+     "PEG400": {
+      "5%": {
+       "alarm": 0.075,
+       "ambiguous": 0.122,
+       "pass": 0.803
+      },
+      "10%": {
+       "alarm": 0.183,
+       "ambiguous": 0.241,
+       "pass": 0.576
+      },
+      "25%": {
+       "alarm": 0.999,
+       "ambiguous": 0.001,
+       "pass": 0.0
+      }
+     }
+    }
+   },
+   "20": {
+    "threshold_alarm": 0.1292,
+    "threshold_ambiguous": 0.1128,
+    "clean_alarm": 0.043,
+    "clean_ambiguous": 0.185,
+    "mixed": {
+     "DEG": {
+      "5%": {
+       "alarm": 0.079,
+       "ambiguous": 0.243,
+       "pass": 0.678
+      },
+      "10%": {
+       "alarm": 0.251,
+       "ambiguous": 0.422,
+       "pass": 0.327
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "EG": {
+      "5%": {
+       "alarm": 0.056,
+       "ambiguous": 0.204,
+       "pass": 0.74
+      },
+      "10%": {
+       "alarm": 0.178,
+       "ambiguous": 0.337,
+       "pass": 0.485
+      },
+      "25%": {
+       "alarm": 1.0,
+       "ambiguous": 0.0,
+       "pass": 0.0
+      }
+     },
+     "sorbitol(solid)": {
+      "5%": {
+       "alarm": 0.037,
+       "ambiguous": 0.21,
+       "pass": 0.753
+      },
+      "10%": {
+       "alarm": 0.125,
+       "ambiguous": 0.262,
+       "pass": 0.613
+      },
+      "25%": {
+       "alarm": 0.995,
+       "ambiguous": 0.003,
+       "pass": 0.002
+      }
+     },
+     "PEG400": {
+      "5%": {
+       "alarm": 0.075,
+       "ambiguous": 0.248,
+       "pass": 0.677
+      },
+      "10%": {
+       "alarm": 0.183,
+       "ambiguous": 0.417,
+       "pass": 0.4
+      },
+      "25%": {
+       "alarm": 0.999,
+       "ambiguous": 0.001,
+       "pass": 0.0
+      }
+     }
+    }
+   }
+  }
+ },
+ "verdict": {
+  "10": {
+   "eligible": 12,
+   "beats_random_2x": 7,
+   "supported": true
+  },
+  "20": {
+   "eligible": 12,
+   "beats_random_2x": 7,
+   "supported": true
+  }
+ },
+ "limits": [
+  "same layer and limits as pair_check.py (history layer, buyer's Blaise only)",
+  "signal-share mixing, not w/w",
+  "DEG/EG digitised from 830 nm figure",
+  "no lot-to-lot variation",
+  "not Blaise hardware"
+ ]
+}

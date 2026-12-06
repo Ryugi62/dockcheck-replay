@@ -6,9 +6,9 @@ import run_all
 
 
 def test_counts_match_readme():
-    assert len(run_all.INPUTS) == 8 and len(run_all.SCRIPTS) == 6
+    assert len(run_all.INPUTS) == 8 and len(run_all.SCRIPTS) == 7
     rd = open(os.path.join(HERE, "README.md"), encoding="utf-8").read()
-    assert "8/8 inputs + 6/6 results" in rd
+    assert "8/8 inputs + 7/7 results" in rd
     for s in run_all.SCRIPTS.values():
         assert os.path.exists(os.path.join(HERE, s)) and s in rd
 

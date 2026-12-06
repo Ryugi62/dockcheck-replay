@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""DockCheck replay - re-run the 6 scripts behind every replay number in the Blaise xTech Phase I pitch
-(incl. the shipment/receipt pair check and supplier-history layer) and compare with the saved results (relative tolerance 1e-9).
+"""DockCheck replay - re-run the 7 scripts behind every replay number in the Blaise xTech Phase I pitch
+(incl. the shipment/receipt pair check, supplier-history layer and UNSURE band) and compare with the saved results (relative tolerance 1e-9).
 
     python3 run_all.py            # uses ./data (bundled, CC BY 4.0)
     python3 run_all.py --fetch    # re-download the 8 public inputs into ./data first
 
-Exit 0 = all inputs match their sha256 and all 6 results are identical; 1 = a result differs; 2 = an input is missing or differs."""
+Exit 0 = all inputs match their sha256 and all 7/7 results are identical; 1 = a result differs; 2 = an input is missing or differs."""
 import hashlib, json, os, shutil, subprocess, sys, tempfile, urllib.request, zipfile, io
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 SCRIPTS = {"glycol_sep_result.json": "glycol_sep.py", "glycol_openset_result.json": "glycol_openset.py",
            "glass_bg_result.json": "glass_bg.py", "ww_bridge_result.json": "ww_bridge.py",
-           "openset_785_result.json": "openset_785.py", "pair_check_result.json": "pair_check.py"}
+           "openset_785_result.json": "openset_785.py", "pair_check_result.json": "pair_check.py",
+           "ambiguous_band_result.json": "ambiguous_band.py"}
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618519"
 ZEN = "https://zenodo.org/records/3614035/files/FT-Raman_spc_file_format.zip?download=1"
 ZEN785 = "https://zenodo.org/records/3614035/files/LF-785.zip?download=1"
