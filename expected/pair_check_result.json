@@ -1,0 +1,336 @@
+{
+ "spec": "projects/blaise-xtech-2026/SPEC.md §12 v0.9",
+ "seed": 20261206,
+ "trials": 1000,
+ "input_sha256": "0ea500d7f51b2446f57523883c40f2f3e4551321a30c168e89dca10cf14713ce",
+ "pair": {
+  "snr30": {
+   "threshold": 0.0554,
+   "threshold_raw": 0.2833,
+   "same_device_false_alarm": 0.042,
+   "device_gap": [
+    {
+     "offset_cm1": 1.0,
+     "tilt": 0.0,
+     "false_alarm_raw": 0.082,
+     "false_alarm_aligned": 0.048
+    },
+    {
+     "offset_cm1": 2.0,
+     "tilt": 0.0,
+     "false_alarm_raw": 0.145,
+     "false_alarm_aligned": 0.083
+    },
+    {
+     "offset_cm1": 4.0,
+     "tilt": 0.0,
+     "false_alarm_raw": 0.414,
+     "false_alarm_aligned": 0.211
+    },
+    {
+     "offset_cm1": 0.0,
+     "tilt": 0.1,
+     "false_alarm_raw": 0.011,
+     "false_alarm_aligned": 0.037
+    },
+    {
+     "offset_cm1": 0.0,
+     "tilt": -0.1,
+     "false_alarm_raw": 0.131,
+     "false_alarm_aligned": 0.054
+    },
+    {
+     "offset_cm1": 2.0,
+     "tilt": 0.1,
+     "false_alarm_raw": 0.108,
+     "false_alarm_aligned": 0.073
+    }
+   ],
+   "transit_swap_detect": {
+    "DEG": {
+     "5%": 0.355,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "EG": {
+     "5%": 0.306,
+     "10%": 0.998,
+     "25%": 1.0
+    },
+    "sorbitol(solid)": {
+     "5%": 0.211,
+     "10%": 0.985,
+     "25%": 1.0
+    },
+    "PEG400": {
+     "5%": 0.266,
+     "10%": 0.99,
+     "25%": 1.0
+    }
+   },
+   "transit_swap_detect_device_gap_2cm1": {
+    "DEG": {
+     "5%": 0.381,
+     "10%": 1.0,
+     "25%": 1.0
+    },
+    "EG": {
+     "5%": 0.329,
+     "10%": 0.998,
+     "25%": 1.0
+    },
+    "sorbitol(solid)": {
+     "5%": 0.254,
+     "10%": 0.99,
+     "25%": 1.0
+    },
+    "PEG400": {
+     "5%": 0.293,
+     "10%": 0.996,
+     "25%": 1.0
+    }
+   },
+   "library_other_supplier": {
+    "threshold": 0.0377,
+    "false_alarm_supplier_A_normal": 1.0,
+    "false_alarm_supplier_B_normal": 0.042
+   },
+   "supplier_origin_swap": {
+    "pair_only": {
+     "DEG": {
+      "5%": 0.059,
+      "10%": 0.049,
+      "25%": 0.051
+     },
+     "EG": {
+      "5%": 0.048,
+      "10%": 0.054,
+      "25%": 0.056
+     },
+     "sorbitol(solid)": {
+      "5%": 0.049,
+      "10%": 0.044,
+      "25%": 0.044
+     },
+     "PEG400": {
+      "5%": 0.048,
+      "10%": 0.043,
+      "25%": 0.049
+     }
+    },
+    "with_history": {
+     "DEG": {
+      "5%": 0.679,
+      "10%": 1.0,
+      "25%": 1.0
+     },
+     "EG": {
+      "5%": 0.573,
+      "10%": 1.0,
+      "25%": 1.0
+     },
+     "sorbitol(solid)": {
+      "5%": 0.523,
+      "10%": 1.0,
+      "25%": 1.0
+     },
+     "PEG400": {
+      "5%": 0.454,
+      "10%": 1.0,
+      "25%": 1.0
+     }
+    },
+    "history_threshold": 0.0449,
+    "history_false_alarm": 0.047,
+    "two_layer_false_alarm": 0.095
+   }
+  },
+  "snr10": {
+   "threshold": 0.1674,
+   "threshold_raw": 0.3699,
+   "same_device_false_alarm": 0.057,
+   "device_gap": [
+    {
+     "offset_cm1": 1.0,
+     "tilt": 0.0,
+     "false_alarm_raw": 0.057,
+     "false_alarm_aligned": 0.057
+    },
+    {
+     "offset_cm1": 2.0,
+     "tilt": 0.0,
+     "false_alarm_raw": 0.15,
+     "false_alarm_aligned": 0.073
+    },
+    {
+     "offset_cm1": 4.0,
+     "tilt": 0.0,
+     "false_alarm_raw": 0.339,
+     "false_alarm_aligned": 0.226
+    },
+    {
+     "offset_cm1": 0.0,
+     "tilt": 0.1,
+     "false_alarm_raw": 0.013,
+     "false_alarm_aligned": 0.052
+    },
+    {
+     "offset_cm1": 0.0,
+     "tilt": -0.1,
+     "false_alarm_raw": 0.111,
+     "false_alarm_aligned": 0.059
+    },
+    {
+     "offset_cm1": 2.0,
+     "tilt": 0.1,
+     "false_alarm_raw": 0.076,
+     "false_alarm_aligned": 0.066
+    }
+   ],
+   "transit_swap_detect": {
+    "DEG": {
+     "5%": 0.049,
+     "10%": 0.072,
+     "25%": 0.963
+    },
+    "EG": {
+     "5%": 0.03,
+     "10%": 0.052,
+     "25%": 0.938
+    },
+    "sorbitol(solid)": {
+     "5%": 0.048,
+     "10%": 0.032,
+     "25%": 0.848
+    },
+    "PEG400": {
+     "5%": 0.036,
+     "10%": 0.092,
+     "25%": 0.866
+    }
+   },
+   "transit_swap_detect_device_gap_2cm1": {
+    "DEG": {
+     "5%": 0.072,
+     "10%": 0.091,
+     "25%": 0.954
+    },
+    "EG": {
+     "5%": 0.069,
+     "10%": 0.078,
+     "25%": 0.951
+    },
+    "sorbitol(solid)": {
+     "5%": 0.061,
+     "10%": 0.055,
+     "25%": 0.836
+    },
+    "PEG400": {
+     "5%": 0.059,
+     "10%": 0.111,
+     "25%": 0.89
+    }
+   },
+   "library_other_supplier": {
+    "threshold": 0.1112,
+    "false_alarm_supplier_A_normal": 1.0,
+    "false_alarm_supplier_B_normal": 0.057
+   },
+   "supplier_origin_swap": {
+    "pair_only": {
+     "DEG": {
+      "5%": 0.052,
+      "10%": 0.058,
+      "25%": 0.047
+     },
+     "EG": {
+      "5%": 0.056,
+      "10%": 0.088,
+      "25%": 0.053
+     },
+     "sorbitol(solid)": {
+      "5%": 0.054,
+      "10%": 0.072,
+      "25%": 0.092
+     },
+     "PEG400": {
+      "5%": 0.051,
+      "10%": 0.043,
+      "25%": 0.051
+     }
+    },
+    "with_history": {
+     "DEG": {
+      "5%": 0.072,
+      "10%": 0.241,
+      "25%": 1.0
+     },
+     "EG": {
+      "5%": 0.056,
+      "10%": 0.173,
+      "25%": 1.0
+     },
+     "sorbitol(solid)": {
+      "5%": 0.054,
+      "10%": 0.143,
+      "25%": 0.998
+     },
+     "PEG400": {
+      "5%": 0.073,
+      "10%": 0.161,
+      "25%": 0.999
+     }
+    },
+    "history_threshold": 0.1294,
+    "history_false_alarm": 0.048,
+    "two_layer_false_alarm": 0.129
+   }
+  }
+ },
+ "conditions": {
+  "same_device_false_alarm_snr30": {
+   "value": 0.042,
+   "op": "<=",
+   "threshold": 0.08,
+   "pass": true
+  },
+  "aligned_false_alarm_offset2_snr30": {
+   "value": 0.083,
+   "op": "<=",
+   "threshold": 0.1,
+   "pass": true
+  },
+  "transit_DEG25_detect_snr30": {
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.9,
+   "pass": true
+  },
+  "transit_EG25_detect_snr30": {
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.9,
+   "pass": true
+  },
+  "history_sorbitol25_detect_snr30": {
+   "value": 1.0,
+   "op": ">=",
+   "threshold": 0.9,
+   "pass": true
+  },
+  "pair_fa_below_library_fa_snr30": {
+   "value": -0.958,
+   "op": "<=",
+   "threshold": 0.0,
+   "pass": true
+  }
+ },
+ "limits": [
+  "signal-share mixing of normalised spectra, not w/w",
+  "DEG/EG are digitised from an 830 nm SORS figure (other instrument), PG/sorbitol/PEG from 785 nm dispersive",
+  "one spectrum per supplier - no lot-to-lot variation data",
+  "device gap simulated as wavenumber offset + linear response tilt, not measured on two Blaise units",
+  "drum wall (HDPE) not modelled - assumes a sampled vial",
+  "not Blaise hardware"
+ ]
+}

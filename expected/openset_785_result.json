@@ -1,0 +1,369 @@
+{
+ "refs": "Resolve 830 nm digitized (4)",
+ "queries": "Zenodo 3614035 LF-785 (785 nm dispersive, WinSpec SPE)",
+ "transfer": {
+  "PG_785_cosine_to_refs": {
+   "DEG": 0.142,
+   "EG": 0.074,
+   "glycerol": 0.103,
+   "PG": 0.234
+  },
+  "n_per_snr": 300,
+  "snr30_PG_785_matched_PG": 1.0,
+  "snr10_PG_785_matched_PG": 1.0
+ },
+ "openset": {
+  "snr30": {
+   "th_share": 0.0,
+   "th_resid": 0.4218,
+   "false_alarm_R1": 0.05,
+   "false_alarm_R2": 0.027,
+   "detect": {
+    "PG_supplier2": {
+     "5%": {
+      "R1": 0.0,
+      "R2": 0.007
+     },
+     "10%": {
+      "R1": 0.0,
+      "R2": 0.007
+     },
+     "25%": {
+      "R1": 0.0,
+      "R2": 0.0
+     },
+     "50%": {
+      "R1": 0.0,
+      "R2": 0.0
+     },
+     "100%": {
+      "R1": 0.0,
+      "R2": 0.0
+     }
+    },
+    "sorbitol(solid)": {
+     "5%": {
+      "R1": 0.0,
+      "R2": 0.0
+     },
+     "10%": {
+      "R1": 0.043,
+      "R2": 0.043
+     },
+     "25%": {
+      "R1": 1.0,
+      "R2": 1.0
+     },
+     "50%": {
+      "R1": 1.0,
+      "R2": 1.0
+     },
+     "100%": {
+      "R1": 1.0,
+      "R2": 1.0
+     }
+    },
+    "PEG400": {
+     "5%": {
+      "R1": 0.017,
+      "R2": 0.017
+     },
+     "10%": {
+      "R1": 0.66,
+      "R2": 0.66
+     },
+     "25%": {
+      "R1": 1.0,
+      "R2": 1.0
+     },
+     "50%": {
+      "R1": 1.0,
+      "R2": 1.0
+     },
+     "100%": {
+      "R1": 1.0,
+      "R2": 1.0
+     }
+    }
+   }
+  },
+  "snr10": {
+   "th_share": 0.0,
+   "th_resid": 0.4731,
+   "false_alarm_R1": 0.05,
+   "false_alarm_R2": 0.033,
+   "detect": {
+    "PG_supplier2": {
+     "5%": {
+      "R1": 0.023,
+      "R2": 0.047
+     },
+     "10%": {
+      "R1": 0.003,
+      "R2": 0.01
+     },
+     "25%": {
+      "R1": 0.007,
+      "R2": 0.013
+     },
+     "50%": {
+      "R1": 0.003,
+      "R2": 0.003
+     },
+     "100%": {
+      "R1": 0.003,
+      "R2": 0.003
+     }
+    },
+    "sorbitol(solid)": {
+     "5%": {
+      "R1": 0.053,
+      "R2": 0.053
+     },
+     "10%": {
+      "R1": 0.247,
+      "R2": 0.247
+     },
+     "25%": {
+      "R1": 0.997,
+      "R2": 0.997
+     },
+     "50%": {
+      "R1": 1.0,
+      "R2": 1.0
+     },
+     "100%": {
+      "R1": 1.0,
+      "R2": 1.0
+     }
+    },
+    "PEG400": {
+     "5%": {
+      "R1": 0.15,
+      "R2": 0.153
+     },
+     "10%": {
+      "R1": 0.607,
+      "R2": 0.607
+     },
+     "25%": {
+      "R1": 1.0,
+      "R2": 1.0
+     },
+     "50%": {
+      "R1": 1.0,
+      "R2": 1.0
+     },
+     "100%": {
+      "R1": 1.0,
+      "R2": 1.0
+     }
+    }
+   }
+  }
+ },
+ "limits": [
+  "signal-share mixing of normalised spectra, not w/w (solid vs liquid, raw counts cannot bridge)",
+  "sorbitol spectrum is the solid powder, not the 70% syrup solution",
+  "queries from a 785 nm dispersive instrument, references from an 830 nm SORS figure - 785 is not Blaise 808",
+  "no glass-vial background"
+ ],
+ "band_only": {
+  "why": "785 raw spectra are ~99% broad background (bands 3-13% above it); raw pass could ride on background shape, so the claim number is this band-only run",
+  "background": {
+   "PG_FT": {
+    "background_fraction": 0.992,
+    "peak_over_background": 0.041
+   },
+   "PG_supplier2": {
+    "background_fraction": 0.992,
+    "peak_over_background": 0.054
+   },
+   "sorbitol(solid)": {
+    "background_fraction": 0.991,
+    "peak_over_background": 0.125
+   },
+   "PEG400": {
+    "background_fraction": 0.99,
+    "peak_over_background": 0.032
+   }
+  },
+  "transfer": {
+   "PG_785_cosine_to_refs": {
+    "DEG": 0.286,
+    "EG": 0.208,
+    "glycerol": 0.383,
+    "PG": 0.647
+   },
+   "n_per_snr": 300,
+   "snr30_PG_785_matched_PG": 1.0,
+   "snr10_PG_785_matched_PG": 1.0
+  },
+  "openset": {
+   "snr30": {
+    "th_share": 0.0,
+    "th_resid": 0.444,
+    "false_alarm_R1": 0.05,
+    "false_alarm_R2": 0.03,
+    "detect": {
+     "PG_supplier2": {
+      "5%": {
+       "R1": 0.003,
+       "R2": 0.003
+      },
+      "10%": {
+       "R1": 0.003,
+       "R2": 0.003
+      },
+      "25%": {
+       "R1": 0.003,
+       "R2": 0.003
+      },
+      "50%": {
+       "R1": 0.0,
+       "R2": 0.0
+      },
+      "100%": {
+       "R1": 0.0,
+       "R2": 0.0
+      }
+     },
+     "sorbitol(solid)": {
+      "5%": {
+       "R1": 0.147,
+       "R2": 0.147
+      },
+      "10%": {
+       "R1": 0.557,
+       "R2": 0.557
+      },
+      "25%": {
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "50%": {
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "100%": {
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     },
+     "PEG400": {
+      "5%": {
+       "R1": 0.313,
+       "R2": 0.313
+      },
+      "10%": {
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "25%": {
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "50%": {
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "100%": {
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    }
+   },
+   "snr10": {
+    "th_share": 0.005,
+    "th_resid": 0.4905,
+    "false_alarm_R1": 0.05,
+    "false_alarm_R2": 0.073,
+    "detect": {
+     "PG_supplier2": {
+      "5%": {
+       "R1": 0.053,
+       "R2": 0.07
+      },
+      "10%": {
+       "R1": 0.033,
+       "R2": 0.037
+      },
+      "25%": {
+       "R1": 0.033,
+       "R2": 0.033
+      },
+      "50%": {
+       "R1": 0.04,
+       "R2": 0.04
+      },
+      "100%": {
+       "R1": 0.027,
+       "R2": 0.027
+      }
+     },
+     "sorbitol(solid)": {
+      "5%": {
+       "R1": 0.207,
+       "R2": 0.21
+      },
+      "10%": {
+       "R1": 0.513,
+       "R2": 0.513
+      },
+      "25%": {
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "50%": {
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "100%": {
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     },
+     "PEG400": {
+      "5%": {
+       "R1": 0.277,
+       "R2": 0.277
+      },
+      "10%": {
+       "R1": 0.85,
+       "R2": 0.85
+      },
+      "25%": {
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "50%": {
+       "R1": 1.0,
+       "R2": 1.0
+      },
+      "100%": {
+       "R1": 1.0,
+       "R2": 1.0
+      }
+     }
+    }
+   }
+  },
+  "snr_note": "SNR is per strongest band after background removal; with this instrument's background, shot-noise band SNR ~ (peak/background)*sqrt(N)"
+ },
+ "laser_nm": 784.97,
+ "pg785_bands": [
+  803.5,
+  840.6,
+  924.3,
+  1460.3
+ ],
+ "input_sha256": "0ea500d7f51b2446f57523883c40f2f3e4551321a30c168e89dca10cf14713ce",
+ "members": {
+  "PG_FT": "LF-785/4_Monomeric polyols/25_alpha_propylene_glycol_PSM_LF-785.SPE",
+  "PG_supplier2": "LF-785/4_Monomeric polyols/26_beta_propylene_glycol_Scharlau_LF-785.SPE",
+  "sorbitol(solid)": "LF-785/4_Monomeric polyols/29_D-sorbitol_Sigma_LF-785.SPE",
+  "PEG400": "LF-785/9_Polymers/64_polyethylene_glycol_400_BDH_LF-785.SPE"
+ },
+ "compare_ft_1064": "glycol_openset_result.json (same rule, same seed)"
+}

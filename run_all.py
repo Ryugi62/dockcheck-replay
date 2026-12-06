@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
-"""DockCheck replay - re-run the 4 scripts behind every replay number in the Blaise xTech Phase I pitch
-and compare with the saved results (relative tolerance 1e-9).
+"""DockCheck replay - re-run the 6 scripts behind every replay number in the Blaise xTech Phase I pitch
+(incl. the shipment/receipt pair check and supplier-history layer) and compare with the saved results (relative tolerance 1e-9).
 
     python3 run_all.py            # uses ./data (bundled, CC BY 4.0)
-    python3 run_all.py --fetch    # re-download the 7 public inputs into ./data first
+    python3 run_all.py --fetch    # re-download the 8 public inputs into ./data first
 
-Exit 0 = all inputs match their sha256 and all 4 results are identical; 1 = a result differs; 2 = an input is missing or differs."""
+Exit 0 = all inputs match their sha256 and all 6 results are identical; 1 = a result differs; 2 = an input is missing or differs."""
 import hashlib, json, os, shutil, subprocess, sys, tempfile, urllib.request, zipfile, io
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 SCRIPTS = {"glycol_sep_result.json": "glycol_sep.py", "glycol_openset_result.json": "glycol_openset.py",
-           "glass_bg_result.json": "glass_bg.py", "ww_bridge_result.json": "ww_bridge.py"}
+           "glass_bg_result.json": "glass_bg.py", "ww_bridge_result.json": "ww_bridge.py",
+           "openset_785_result.json": "openset_785.py", "pair_check_result.json": "pair_check.py"}
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618519"
 ZEN = "https://zenodo.org/records/3614035/files/FT-Raman_spc_file_format.zip?download=1"
+ZEN785 = "https://zenodo.org/records/3614035/files/LF-785.zip?download=1"
 ZP = "zenodo3614035/ftspc/FT-Raman_spc/"
 # relative path -> (sha256, where it comes from)
 INPUTS = {
@@ -24,6 +26,7 @@ INPUTS = {
     ZP + "4_Monomeric polyols/26_beta_propylene_glycol_Scharlau_FT-Raman.spc": ("54cbcb0545c5bb889424b7684390c09b62465d4de396acf61d1fe6847fea65fd", ZEN),
     ZP + "4_Monomeric polyols/29_D-sorbitol_Sigma_FT-Raman.spc": ("7733a32923777e68b8b6248619268ba98965f345180b4bbe224a66652ea56a1b", ZEN),
     ZP + "9_Polymers/64_polyethylene_glycol_400_BDH_FT-Raman.spc": ("8463ec1edb422f8c60769119a7b38c4e1ad5ed2b4c8aa91d108df73996a6c530", ZEN),
+    "zenodo3614035/LF-785.zip": ("0ea500d7f51b2446f57523883c40f2f3e4551321a30c168e89dca10cf14713ce", ZEN785),
 }
 TOL = 1e-9
 
@@ -65,6 +68,7 @@ def fetch():
             dst = os.path.join(DATA, rel)
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             open(dst, "wb").write(z.read(rel[len("zenodo3614035/ftspc/"):]))
+    open(os.path.join(DATA, "zenodo3614035/LF-785.zip"), "wb").write(get(ZEN785))  # whole zip, unmodified
 
 
 def check_inputs():
